@@ -1,0 +1,6 @@
+train: C:/Users/manav/Desktop/animal_intrusion_detector/Tigers.v2i.yolov11/train/images
+val: C:/Users/manav/Desktop/animal_intrusion_detector/Tigers.v2i.yolov11/valid/images
+test: C:/Users/manav/Desktop/animal_intrusion_detector/Tigers.v2i.yolov11/test/images
+
+nc: 2
+names: ['tiger','elephant']

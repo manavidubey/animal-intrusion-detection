@@ -1,0 +1,3 @@
+Model used: Use Case 1 - Dangerous Animal Entering
+Predicted label: wolf
+User marked this as incorrect.
